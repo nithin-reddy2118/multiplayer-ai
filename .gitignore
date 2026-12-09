@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build & distribution outputs
+build/
+dist/
+coverage/
+
+# Environment variables & private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+.secrets/
+
+# Local runtime persistence & caches
+.data/
+.cache/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Archives & large uploaded session assets
+*.zip
+*.tar.gz
+public/assets/aistudio/

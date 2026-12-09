@@ -1,0 +1,6 @@
+{
+  "name": "MULTIPLAYER AI",
+  "description": "All AI. One Universe. Discover, compare, and collaborate with multiple AI models and autonomous agents in a shared workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
